@@ -1,6 +1,5 @@
-/firmware/.pio/
-__pycache__/
-/.venv/
-/dist/
-/AGENTS.md
-.DS_Store
+.venv/
+.pio/
+firmware/.pio/
+firmware/lib/
+dist/
